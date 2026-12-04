@@ -1,0 +1,114 @@
+{
+  "schema_version": "1.0.0",
+  "updated_at": "2026-12-04",
+  "platforms": [
+    {
+      "id": "workday",
+      "name": "Workday",
+      "hosts": ["*.myworkdayjobs.com", "*.myworkday.com", "*.myworkdaysite.com"],
+      "architecture": "Multi-step React SPA (6 steps)",
+      "account_wall": "Yes (per-employer tenant account)",
+      "typical_steps": 6,
+      "date_schema": "Segmented MM/YYYY or MM/DD/YYYY spinbuttons",
+      "resume_max_mb": 5,
+      "top_trap": "Multi-column PDFs scramble Experience blocks; searchable comboboxes require clicking dropdown chip",
+      "guide": "guides/workday.md"
+    },
+    {
+      "id": "greenhouse",
+      "name": "Greenhouse",
+      "hosts": ["job-boards.greenhouse.io", "boards.greenhouse.io", "boards.eu.greenhouse.io"],
+      "architecture": "Single-page React v2 / Classic embed (gh_jid)",
+      "account_wall": "No (optional email verification code)",
+      "typical_steps": 1,
+      "date_schema": "Separate Month and Year dropdowns",
+      "resume_max_mb": 5,
+      "top_trap": "react-select comboboxes require explicit option click; URL fields enforce https:// prefix",
+      "guide": "guides/greenhouse.md"
+    },
+    {
+      "id": "lever",
+      "name": "Lever",
+      "hosts": ["jobs.lever.co", "jobs.eu.lever.co"],
+      "architecture": "Single-page server-rendered form + async parser",
+      "account_wall": "No",
+      "typical_steps": 1,
+      "date_schema": "Free text or card-defined date inputs",
+      "resume_max_mb": 5,
+      "top_trap": "Async resume parser overwrites manually edited contact fields 2-3s after upload",
+      "guide": "guides/lever.md"
+    },
+    {
+      "id": "ashby",
+      "name": "Ashby",
+      "hosts": ["jobs.ashbyhq.com"],
+      "architecture": "Single-page React/GraphQL typed form",
+      "account_wall": "No",
+      "typical_steps": 1,
+      "date_schema": "ISO YYYY-MM-DD or MM/YYYY typed inputs",
+      "resume_max_mb": 10,
+      "top_trap": "Yes/No booleans use styled ARIA buttons instead of native radios; separate autofill vs formal resume field",
+      "guide": "guides/ashby.md"
+    },
+    {
+      "id": "icims",
+      "name": "iCIMS / Jibe Cloud",
+      "hosts": ["*.icims.com", "*.jibeapply.com"],
+      "architecture": "Nested iframe wizard (#icims_content_iframe)",
+      "account_wall": "Yes (email lookup / candidate profile)",
+      "typical_steps": 4,
+      "date_schema": "MM/YYYY or separate Month/Year selects",
+      "resume_max_mb": 5,
+      "top_trap": "Country selection reloads State/Province DOM; tables break legacy resume parser",
+      "guide": "guides/icims.md"
+    },
+    {
+      "id": "taleo",
+      "name": "Oracle Taleo & Recruiting Cloud",
+      "hosts": ["*.taleo.net", "*.oraclecloud.com"],
+      "architecture": "Oracle JET Web Components (CX) / Multi-page wizard (Taleo)",
+      "account_wall": "Email PIN (Oracle CX) or Account Login (Taleo)",
+      "typical_steps": 5,
+      "date_schema": "MM/YYYY or MM/DD/YYYY + Oracle JET date pickers",
+      "resume_max_mb": 5,
+      "top_trap": "Collapsed 'Fields to fix: N' profile tiles require inline Save before Next/Submit",
+      "guide": "guides/taleo.md"
+    },
+    {
+      "id": "successfactors",
+      "name": "SAP SuccessFactors",
+      "hosts": ["*.successfactors.com", "*.sapsf.com", "*.jobs2web.com"],
+      "architecture": "White-label RMK + collapsible profile accordions",
+      "account_wall": "Yes (per-employer profile + privacy consent)",
+      "typical_steps": 3,
+      "date_schema": "Locale-dependent DD/MM/YYYY vs MM/DD/YYYY",
+      "resume_max_mb": 5,
+      "top_trap": "Required fields hidden inside collapsed accordions; EU vs US date order mismatch",
+      "guide": "guides/successfactors.md"
+    },
+    {
+      "id": "smartrecruiters",
+      "name": "SmartRecruiters",
+      "hosts": ["jobs.smartrecruiters.com", "careers.smartrecruiters.com"],
+      "architecture": "Shadow DOM Web Components (spl-* OneClick UI)",
+      "account_wall": "No (email confirmation + optional SmartProfile)",
+      "typical_steps": 2,
+      "date_schema": "MM/YYYY experience/education card inputs",
+      "resume_max_mb": 10,
+      "top_trap": "Open Shadow DOM inputs hidden from standard DOM queries; geocoded city autocomplete must be clicked",
+      "guide": "guides/smartrecruiters.md"
+    },
+    {
+      "id": "google-forms",
+      "name": "Google Forms",
+      "hosts": ["docs.google.com/forms", "forms.gle"],
+      "architecture": "Multi-section ARIA branching form",
+      "account_wall": "Only when Drive file upload or 1-response limit enabled",
+      "typical_steps": 2,
+      "date_schema": "Native date input (ISO YYYY-MM-DD)",
+      "resume_max_mb": 10,
+      "top_trap": "Restricted Google Drive resume links return Access Denied; custom ARIA listbox/radio controls",
+      "guide": "guides/google-forms.md"
+    }
+  ]
+}

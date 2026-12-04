@@ -1,0 +1,18 @@
+{
+  "name": "ats-form-field-guide",
+  "version": "1.0.0",
+  "description": "Open-source technical reference & candidate checklist for Workday, Greenhouse, Lever, Ashby, iCIMS, Taleo, SuccessFactors, SmartRecruiters, and Google Forms.",
+  "type": "module",
+  "license": "MIT",
+  "scripts": {
+    "validate": "node scripts/validate.mjs"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Tivrin/ats-form-field-guide.git"
+  },
+  "homepage": "https://tivrin.com/extension"
+}
