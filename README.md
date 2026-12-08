@@ -4,7 +4,7 @@
 [![1-Click Autofill Extension](https://img.shields.io/badge/AI_Job_Copilot-Chrome_|_Edge_|_Firefox_|_Opera-111111?logo=googlechrome&logoColor=FACC15)](https://tivrin.com/extension)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 
-Open-source technical reference and candidate checklist documenting how the **9 dominant global Applicant Tracking Systems (ATS) and hiring form engines** parse resumes, structure date/dropdown schemas, handle multi-step flows, and validate candidate inputs — maintained by [**Tivrin**](https://tivrin.com) (**600,000+ open roles** across **33,000+ employers** worldwide).
+Open-source technical reference and candidate checklist documenting how the **9 dominant global Applicant Tracking Systems (ATS) and hiring form engines** parse resumes, structure date/dropdown schemas, handle multi-step flows, and validate candidate inputs — maintained by [**Tivrin**](https://tivrin.com) (**465,000+ open roles** across **34,000+ employers** in **21+ global markets**).
 
 ---
 
@@ -37,8 +37,9 @@ Full structured data available in [`data/ats-matrix.json`](data/ats-matrix.json)
 
 **Never fill out a career portal again.** [**AI Job Copilot by Tivrin**](https://tivrin.com/extension) supports **Chrome, Microsoft Edge, Mozilla Firefox, and Opera** — autofilling Workday, Greenhouse, Lever, Ashby, iCIMS, Taleo, SuccessFactors, SmartRecruiters, Google Forms, and every company's careers site from one structured profile:
 
-- **Chrome Web Store:** [AI Job Copilot by Tivrin](https://chromewebstore.google.com/detail/ai-job-copilot-by-tivrin/lgbahmiopiikenffpkiddgokmfojeljo)
+- **Chrome Web Store:** [AI Job Copilot by Tivrin](https://chromewebstore.google.com/detail/ai-job-copilot-by-tivrin/lgbahmiopiikenffpkiddgokmfojeljo) · **Download Desktop & Mobile Apps:** [tivrin.com/download](https://tivrin.com/download)
 - **All Browsers (Chrome, Edge, Firefox, Opera):** [tivrin.com/extension](https://tivrin.com/extension)
+- **Public Zero-Auth MCP Endpoint:** [`https://tivrin.com/mcp/public`](https://tivrin.com/mcp/public) · **2026 Hiring Pulse Report:** [tivrin.com/reports/hiring-pulse-2026](https://tivrin.com/reports/hiring-pulse-2026)
 
 ### Instant Zero-Sign-In Career Tools on Tivrin
 - **[ATS Resume vs JD Match Grader](https://tivrin.com/tools/jd-match)** — Compare your resume line-by-line against any target job description to surface exact missing keywords.
