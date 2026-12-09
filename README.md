@@ -4,7 +4,7 @@
 [![1-Click Autofill Extension](https://img.shields.io/badge/AI_Job_Copilot-Chrome_|_Edge_|_Firefox_|_Opera-111111?logo=googlechrome&logoColor=FACC15)](https://tivrin.com/extension)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 
-Open-source technical reference and candidate checklist documenting how the **9 dominant global Applicant Tracking Systems (ATS) and hiring form engines** parse resumes, structure date/dropdown schemas, handle multi-step flows, and validate candidate inputs — maintained by [**Tivrin**](https://tivrin.com) (**465,000+ open roles** across **34,000+ employers** in **21+ global markets**).
+Open-source technical reference and candidate checklist documenting how the **9 dominant global Applicant Tracking Systems (ATS) and hiring form engines** parse resumes, structure date/dropdown schemas, handle multi-step flows, and validate candidate inputs — maintained by [**Tivrin**](https://tivrin.com) (**500,000+ verified direct-employer roles** across **34,000+ employers** in **28 global markets**).
 
 ---
 
@@ -56,6 +56,13 @@ Full structured data available in [`data/ats-matrix.json`](data/ats-matrix.json)
 - [**`Tivrin/tivrin-claude-cursor-skills`**](https://github.com/Tivrin/tivrin-claude-cursor-skills) — Ready-to-install Claude Code Skill, Cursor/Windsurf/Copilot/Cline rules & ChatGPT OpenAPI 3.1 Actions.
 
 ---
+
+
+## Tivrin Live Tools & Feeds (`500,000+` Verified Roles · `28` Markets)
+
+- **100%-Remote Global Jobs XML Feed (`10,700+` roles):** [`https://tivrin.com/feeds/generic-remote.xml`](https://tivrin.com/feeds/generic-remote.xml)
+- **Global Visa Sponsor & Eligibility Checker:** [tivrin.com/tools/visa-checker](https://tivrin.com/tools/visa-checker)
+- **MCP Server (`tivrin-mcp-server 1.3.1`, 9 Tools):** [Connector Docs](https://tivrin.com/connector) (`npx -y github:Tivrin/tivrin-mcp-server` or `https://tivrin.com/mcp/public`)
 
 ## Contributing & License
 
