@@ -1,7 +1,7 @@
 # ATS Form Field & Career Portal Engineering Guide
 
 [![Validate ATS Guides](https://github.com/Tivrin/ats-form-field-guide/actions/workflows/validate.yml/badge.svg)](https://github.com/Tivrin/ats-form-field-guide/actions/workflows/validate.yml)
-[![1-Click Autofill Extension](https://img.shields.io/badge/AI_Job_Copilot-Chrome_|_Edge_|_Firefox_|_Opera-111111?logo=googlechrome&logoColor=FACC15)](https://tivrin.com/extension)
+[![1-Click Autofill Extension](https://img.shields.io/badge/AI_Job_Copilot-Chrome_|_Edge_|_Firefox_|_Opera-111111?logo=googlechrome&logoColor=8FA2FF)](https://tivrin.com/extension)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 
 Open-source technical reference and candidate checklist documenting how the **9 dominant global Applicant Tracking Systems (ATS) and hiring form engines** parse resumes, structure date/dropdown schemas, handle multi-step flows, and validate candidate inputs — maintained by [**Tivrin**](https://tivrin.com) (**500,000+ verified direct-employer roles** across **34,000+ employers** in **28 global markets**).
